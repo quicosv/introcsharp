@@ -9,6 +9,7 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 ## Hola mundo
 
 1. Hola mundo.
+2. Variables.
 
 ## Números
 
