@@ -1,2 +1,19 @@
 # introcsharp
+
 Pequeños programas para empezar con C#. Todo lo relacionado a cada concepto está en los comentarios del código.
+
+Para ejecutar el código usa `dotnet NombreDelArchivo.cs`.
+
+a continación encontrarás el orden en el que deberías leer las cosas.
+
+## Hola mundo
+
+## Números
+
+## tuplas y tipos
+
+## Ramas y bucles
+
+## Colección de listas
+
+## Coincidencia de patrones
