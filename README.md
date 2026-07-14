@@ -8,6 +8,8 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 
 ## Hola mundo
 
+1. Hola mundo.
+
 ## Números
 
 ## tuplas y tipos
