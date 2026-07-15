@@ -24,3 +24,6 @@ Hay que poner un dólar antes de las comillas.
 Dentro del texto entre comillas va la variable entre llaves.
 */
 Console.WriteLine($"Hola {unAmigo}.");
+// Podemos hacer interpolación con tantas variables como queramos
+string otroAmigo="Jaime";
+Console.WriteLine($"En mi pandilla están {unAmigo} y {otroAmigo}.");
