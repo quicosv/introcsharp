@@ -21,3 +21,10 @@ Console.WriteLine($"[{sinEspacios}]");
 // Sin espacios ni al principio ni al final
 sinEspacios=saludo.Trim();
 Console.WriteLine($"[{sinEspacios}]");
+/* 
+Buscar y reemplazar
+
+Se usa el método replace(búsqueda,sustitución)
+*/
+sinEspacios=sinEspacios.Replace("Hola","Saludos");
+Console.WriteLine(sinEspacios);
