@@ -8,3 +8,16 @@ Aprovecharemos que la operación se puede poner directamente en la interpolació
 */
 Console.WriteLine($"{primerNombre} tiene {primerNombre.Length} letras.");
 Console.WriteLine($"{segundoNombre} tiene {segundoNombre.Length} letras.");
+// Eliminar espacios
+string saludo="    Hola mundo.     ";
+// Los métodos con cadenas devuelven cadenas nuevas y no cambian la original.
+Console.WriteLine($"[{saludo}]");
+// Sin espacios a la izquierda
+string sinEspacios=saludo.TrimStart();
+Console.WriteLine($"[{sinEspacios}]");
+// Sin espacios a la derecha
+sinEspacios=saludo.TrimEnd();
+Console.WriteLine($"[{sinEspacios}]");
+// Sin espacios ni al principio ni al final
+sinEspacios=saludo.Trim();
+Console.WriteLine($"[{sinEspacios}]");
