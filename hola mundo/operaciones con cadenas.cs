@@ -32,3 +32,7 @@ Console.WriteLine(sinEspacios);
 Console.WriteLine(sinEspacios.ToUpper());
 // Convertir a minúsculas
 Console.WriteLine(sinEspacios.ToLower());
+// Buscar (sin reemplazar)
+string principio="en un lugar de la Mancha";
+Console.WriteLine(principio.Contains("lugar")); // Ture
+Console.WriteLine(principio.Contains("sitio")); // False
