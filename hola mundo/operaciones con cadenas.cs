@@ -28,3 +28,7 @@ Se usa el método replace(búsqueda,sustitución)
 */
 sinEspacios=sinEspacios.Replace("Hola","Saludos");
 Console.WriteLine(sinEspacios);
+// Convertir a mayúsculas
+Console.WriteLine(sinEspacios.ToUpper());
+// Convertir a minúsculas
+Console.WriteLine(sinEspacios.ToLower());
