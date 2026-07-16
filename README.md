@@ -10,6 +10,8 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 
 1. Hola mundo.
 2. Variables.
+3. Operaciones con cadenas.
+4. Desafío.
 
 ## Números
 

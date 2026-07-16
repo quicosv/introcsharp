@@ -36,3 +36,10 @@ Console.WriteLine(sinEspacios.ToLower());
 string principio="en un lugar de la Mancha";
 Console.WriteLine(principio.Contains("lugar")); // Ture
 Console.WriteLine(principio.Contains("sitio")); // False
+/*
+Con StartsWith se busca al principio de la cadena.
+
+Con EndsWith se busca al final de una cadnea.
+
+Ejemplo en el desafío.
+*/
