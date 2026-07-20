@@ -15,6 +15,8 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 
 ## Números
 
+1. Enteros.
+
 ## tuplas y tipos
 
 ## Ramas y bucles
