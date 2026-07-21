@@ -17,6 +17,7 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 
 1. Enteros.
 2. Orden de operaciones.
+3. Límites.
 
 ## tuplas y tipos
 
