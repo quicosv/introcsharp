@@ -16,6 +16,7 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 ## Números
 
 1. Enteros.
+2. Orden de operaciones.
 
 ## tuplas y tipos
 
