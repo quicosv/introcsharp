@@ -18,7 +18,8 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 1. Enteros.
 2. Orden de operaciones.
 3. Double.
-4. Límites.
+4. Decimal.
+5. Límites.
 
 ## tuplas y tipos
 
