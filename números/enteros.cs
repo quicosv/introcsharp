@@ -12,3 +12,6 @@ Console.WriteLine(producto);
 // Cociente
 int cociente=x/y;
 Console.WriteLine(cociente);
+// Resto de la división
+int resto=x%y;
+Console.WriteLine(resto);
