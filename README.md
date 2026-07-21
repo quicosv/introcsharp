@@ -20,6 +20,7 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 3. Double.
 4. Decimal.
 5. Límites.
+6. Desafío.
 
 ## tuplas y tipos
 
