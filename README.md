@@ -29,6 +29,8 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 
 ## Ramas y bucles
 
+1. Condiciones.
+
 ## Colección de listas
 
 ## Coincidencia de patrones
