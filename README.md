@@ -34,6 +34,7 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 3. Do While.
 4. For.
 5. Anidados.
+6. Desafío.
 
 ## Colección de listas
 
