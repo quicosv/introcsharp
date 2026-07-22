@@ -30,7 +30,9 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 ## Ramas y bucles
 
 1. Condiciones.
-2. Bucles.
+2. While.
+3. Do While.
+4. For.
 
 ## Colección de listas
 
