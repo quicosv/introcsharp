@@ -33,6 +33,7 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 2. While.
 3. Do While.
 4. For.
+5. Anidados.
 
 ## Colección de listas
 
