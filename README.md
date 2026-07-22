@@ -24,6 +24,8 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 
 ## tuplas y tipos
 
+1. tuplas.
+
 ## Ramas y bucles
 
 ## Colección de listas
