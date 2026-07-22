@@ -9,3 +9,6 @@ Console.WriteLine($"Una línea del origen al punto {pt} tiene una pendiente de {
 // Modificar elementos del la tupla
 pt.X=pt.X+5;
 Console.WriteLine($"el nuevo punto es {pt}.");
+// Crear otra tupla a partir de esta
+var pt2 = pt with {Y=10};
+Console.WriteLine($"El punto 'pt2' está en {pt2}.");
