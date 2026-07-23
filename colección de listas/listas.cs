@@ -40,3 +40,9 @@ else
 {
 	Console.WriteLine($"{persona} tiene el índice {indice}.");
 }
+// Ordenar la lista
+nombres.Sort();
+foreach (var nombre in nombres)
+{
+	Console.WriteLine($"{nombre}.");
+}
