@@ -42,3 +42,5 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 2. Desafío.
 
 ## Coincidencia de patrones
+
+1. Patrones.
