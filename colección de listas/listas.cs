@@ -14,3 +14,6 @@ foreach (var nombre in nombres)
 {
 	Console.WriteLine($"Hola {nombre}.");
 }
+// Acceder por índice
+Console.WriteLine($"el primer elemento es {nombres[0]}.");
+Console.WriteLine($"También están {nombres[1]} y {nombres[2]}.");
