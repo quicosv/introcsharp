@@ -17,3 +17,5 @@ foreach (var nombre in nombres)
 // Acceder por índice
 Console.WriteLine($"el primer elemento es {nombres[0]}.");
 Console.WriteLine($"También están {nombres[1]} y {nombres[2]}.");
+// Cantidad de elementos
+Console.WriteLine($"En la lista hay {nombres.Count} personas.");
