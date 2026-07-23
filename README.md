@@ -38,4 +38,6 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 
 ## Colección de listas
 
+1. Listas.
+
 ## Coincidencia de patrones
