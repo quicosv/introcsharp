@@ -43,4 +43,5 @@ a continación encontrarás el orden en el que deberías leer las cosas.
 
 ## Coincidencia de patrones
 
-1. Patrones.
+1. Igualar valor.
+2. Enum.
