@@ -1,3 +1,18 @@
+/*
+Estamos creando un método. La sintaxis de los métodos es:
+
+LoQueDevuelve NombreDelMétodo(parámetros) {
+Instrucciones
+}
+
+Por lo tanto, aquí el método se llama ListaDeMovimientos y recibe una cadena.
+
+La palabra static significa que no queremos crear un objeto para usarlo.
+
+IEnumerable significa que nos gustaría recorrer lo que devuelva con un bucle.
+
+El menor que y el mayor que es para indicar el tipo (como en las listas) y lo de dentro es una tupla con el tipo de movimiento (el enum que viene luego) y la cantidad.
+*/
 static IEnumerable<(TipoDeMovimiento tipo, double cantidad)> ListaDeMovimientos(string entrada)
 {
 	var lector = new StringReader(entrada);
@@ -10,6 +25,10 @@ static IEnumerable<(TipoDeMovimiento tipo, double cantidad)> ListaDeMovimientos(
 		{
 			if(categoria.ToLower() is "ingreso")
 			{
+				/*
+				Si solo ponemos return, devolvería el valor y terminaría con la funicón.
+				Al poner yield le decimos que devuelva ese valor a la lista de valores y que siga ejecutando la función.
+				*/
 				yield return (TipoDeMovimiento.Ingreso,cantidad);
 			}
 			else if(categoria.ToLower() is "gasto")
@@ -23,6 +42,7 @@ static IEnumerable<(TipoDeMovimiento tipo, double cantidad)> ListaDeMovimientos(
 		}
 	}
 }
+// Con un enum representamos los tipos de valores que puede tener el movimiento.
 public enum TipoDeMovimiento
 {
 	Ingreso,
