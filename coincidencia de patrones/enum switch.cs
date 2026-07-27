@@ -28,7 +28,7 @@ foreach (var movimiento in ListaDeMovimientos(anotaciones))
 	{
 		(TipoDeMovimiento.Ingreso, var cantidad) => cantidad,
 		(TipoDeMovimiento.Gasto, var cantidad) => -cantidad,
-		_ => 0.0,
+		_ => 0.0, // Cualquier valor que no coincida con los anteriores
 	};
 	Console.WriteLine($"He encontrado un {movimiento.tipo} de {movimiento.cantidad}.");
 	Console.WriteLine($"Ahora el saldo es {saldoInicial}.");
