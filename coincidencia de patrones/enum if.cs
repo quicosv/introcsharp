@@ -1,3 +1,34 @@
+string anotaciones = """
+ingreso,10000,Saldo inicial.
+ingreso,500,Ingreso regular
+gasto,1000,Alquiler.
+ingreso,2000,Trabajo por cuenta propia.
+gasto,300,Comida.
+ingreso,700,Regalo de un amigo.
+gasto,150,facturas.
+ingreso,1200,Devolución Hacienda.
+gasto,500,Coche.
+ingreso,400,Reembolso
+gasto,250,Cena.
+ingreso,3000,Bonus.
+gasto,800,Hipoteca.
+ingreso,600,Dividendos.
+gasto,100,Suscripciones.
+ingreso,1500,Otras actividades.
+gasto,200,Gasolina.
+ingreso,900,Devoluciones.
+gasto,350,Compras.
+ingreso,2500,Proyectos.
+gasto,400,Entretenimiento.
+""";
+double saldoInicial = 0.0;
+foreach (var movimiento in ListaDeMovimientos(anotaciones))
+{
+	if(movimiento.tipo == TipoDeMovimiento.Ingreso) saldoInicial+=movimiento.cantidad;
+	else if(movimiento.tipo == TipoDeMovimiento.Gasto) saldoInicial-=movimiento.cantidad;
+	Console.WriteLine($"He encontrado un {movimiento.tipo} de {movimiento.cantidad}.");
+	Console.WriteLine($"Ahora el saldo es {saldoInicial}.");
+}
 /*
 Estamos creando un método. La sintaxis de los métodos es:
 
